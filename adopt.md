@@ -1,83 +1,66 @@
 # Adopt Living Requirements
 
 For an agent asked to make a project work by Living Requirements.
-Read `manifesto.md`, `method.md` and `default.method.md` first. They
-are at https://github.com/aivarsak/living-requirements.
+Read `method.md` and `examples/` first. They are at
+https://github.com/aivarsak/living-requirements.
 
 ## In the project
 
-1. Copy `manifesto.md`, `method.md` and `default.method.md` from the
-   latest commit on `main` into `living-requirements/` at the project
-   root. Note the commit.
-2. Create `living-requirements/project.method.md`. Ask the person
-   adopting it who holds Product, QA and Engineering by default; one
-   person may hold all three. Then ask only what this project or team
-   does differently from `default.method.md`, and write each
-   difference with its why. If nothing else differs, the file is just:
+1. Ask what the starting point is, if the person has not said: one
+   person, two people, a small team or many teams. Only the
+   one-person example is written. For the others, say that its example
+   is not written yet, show what `next/` has settled for it, and offer
+   the one-person example as the place to start.
+2. Create `method.md` at the root of the project. It holds the whole
+   of `method.md`, then the whole of the example for the starting
+   point, both from the latest commit on `main`. Nothing else is
+   copied. If the project already has a `method.md`, ask before
+   touching it.
+3. Fit the file to this project. Read the project first, and ask the
+   person only what it does not show, in plain words they can answer
+   without knowing how software is built:
+   - **How people use the product:** on the web, through an API or
+     through MCP, and on what: a phone, a tablet or a desktop browser.
+     These become the names test cases are tagged with.
+   - **How they want to try a change before it ships:** on their own
+     computer, at a link they can open anywhere, or both.
+   - **What else they do differently** from what the file says.
 
-   ```md
-   # Project method
+   Do not ask how the product is deployed. If the project can already
+   be deployed, write down how. If it cannot, say so, and set it up
+   with the person when the first change is ready to ship.
 
-   How this project works inside `default.method.md`: only what
-   differs, each with its why.
-
-   Product: <who>. QA: <who>. Engineering: <who>.
-
-   ## Proposals
-   ```
-
-3. Add the block below to the project's `CLAUDE.md`, or to
+   Write the answers into the file. From here on it is the project's
+   own.
+4. Add the block below to the project's `CLAUDE.md`, or to
    `AGENTS.md` if the project uses that. Create `CLAUDE.md` if there
    is neither. Put the commit in place of `<commit>`.
-4. Documents the project already has, a PRD, notes, tickets, are
+5. Documents the project already has, a PRD, notes, tickets, are
    inputs. Do not convert them now. The living files grow from them as
    the work begins.
 
 ```md
 ## Living requirements
 
-We work by Living Requirements. Read these before anything else:
+We work by Living Requirements. Read this before anything else:
 
-@living-requirements/manifesto.md
-@living-requirements/method.md
-@living-requirements/default.method.md
-@living-requirements/project.method.md
+@method.md
 
-The first three came from
-https://github.com/aivarsak/living-requirements at `<commit>`.
+It started from
+https://github.com/aivarsak/living-requirements at `<commit>` and is
+ours to change.
 
-- Never edit the three copied files. What this project does
-  differently goes in `project.method.md`, with its why.
-- Watch the method while you work. When a convention gets in the way
-  or something is missing, add a proposal to the file it belongs to,
-  as `default.method.md` "Tailoring and proposals" says. An approved
-  Upstream proposal becomes a pull request to the repository above.
-- "Update the method" means: fetch the latest, show what changed and
-  what it conflicts with here, and on approval replace the copies and
-  the commit above.
+- It says how we work today. When something in it gets in the way or
+  is missing, propose a change to it. I decide.
+- What would be true for anyone, offer as a pull request to the
+  repository above.
+- "Update the method" means: fetch the latest, show what changed
+  there since `<commit>` and what that conflicts with in ours, and on
+  approval take the changes we want and replace the commit above.
 ```
-
-## For the person, once
-
-5. If the person has no `my.method.md` yet, ask a few questions about
-   how they like to work with an agent: how they review, how they
-   approve, where they work. Write their answers as `my.method.md`
-   where their agent reads its user instructions. For Claude Code that
-   is `~/.claude/my.method.md`, with `@~/.claude/my.method.md` added
-   to `~/.claude/CLAUDE.md`. Start it as:
-
-   ```md
-   # My method
-
-   How I work inside Living Requirements, in every project. Where it
-   and a project's method disagree, the project wins or gets a
-   proposal.
-
-   ## Proposals
-   ```
 
 ## Then
 
-6. Tell the person what was created. Nothing else needs setting up: the
-   product file, features and proof come as the work begins, as
-   `default.method.md` describes.
+6. Tell the person what was created. Nothing else needs setting up:
+   the product file, features and tests come as the work begins, in
+   `living-requirements/`, as their `method.md` describes.

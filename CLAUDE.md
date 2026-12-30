@@ -1,7 +1,7 @@
 # CLAUDE.md
 
-This repository is the method itself. Read `manifesto.md`,
-`method.md`, `default.method.md` and `adopt.md` before anything else.
+This repository is the method itself. Read `method.md`,
+`examples/one-person.md` and `adopt.md` before anything else.
 `README.md` says what each is.
 
 - Every change here is a proposal. Say what it conflicts with across
@@ -11,7 +11,15 @@ This repository is the method itself. Read `manifesto.md`,
   with a better plan or a reason mine is best. The decision goes in
   `decisions.md` with its why, overrules included.
 - A pull request from a project is a proposal like any other.
-- A change to the method that makes `assets/one-pager.html` wrong
-  updates it and `assets/one-pager.png` in the same change.
-- Keep it one method. A project's exception lives in its
-  `project.method.md`, not here.
+- `method.md` holds only what is true for a team of any size. One way
+  of practicing it is an example in `examples/`. `README.md` says how
+  far each has been tried. A project's own way lives in its own
+  `method.md`, not here.
+- An example has a picture of it on one page in `assets/`. A change
+  that makes a picture wrong updates its HTML and its PNG in the same
+  change.
+- What we mean to do next is a plan in `next/`. A plan is deleted
+  when it is done.
+- `decisions.md` says why the method is as it is today. It does not
+  repeat what the method and the examples say. It is not a history: an
+  entry about something that is gone goes too.
