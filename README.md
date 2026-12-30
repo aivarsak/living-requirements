@@ -2,10 +2,16 @@
 
 A method for building software products with AI.
 
+[![Living Requirements for one person and an AI agent, on one page](assets/one-person.png)](assets/one-person.html)
+
+The picture shows one way to practice the method: one person with an
+AI agent. Where it and the text differ, the text wins.
+
 | File | Says |
 | --- | --- |
 | `method.md` | The method: seven principles on one page |
 | `examples/` | Ways to practice it, one for each size of team |
+| `assets/` | Each example on one page, as a picture |
 | `next/` | What we mean to do next |
 | `adopt.md` | How an agent brings it into your project |
 | `decisions.md` | Why it is the way it is |

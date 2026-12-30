@@ -8,7 +8,7 @@ At this size, named accountabilities, gates and dates earn their place. Leaders 
 
 ## Settled
 
-Until 2026-12-30 this was the method itself. Its text is `method.md` and `default.method.md` at commit `3fb22d3`, with its reasons in `decisions.md` and its picture in `assets/` at the same commit. It holds:
+Until 2026-12-30 this was the method itself. Its text is `method.md` and `default.method.md` at commit `3fb22d3`, with its reasons in `decisions.md` and its picture, `assets/one-pager.html`, at the same commit. It holds:
 
 - **Two loops and two gates:** shape and learn, the commit gate, build and prove, the release gate.
 - **Three accountabilities:** Product for intent, QA for proof, Engineering for delivery. A gate passes when all three are satisfied and have said so.

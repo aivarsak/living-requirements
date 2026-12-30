@@ -15,7 +15,11 @@ This repository is the method itself. Read `method.md`,
   of practicing it is an example in `examples/`. `README.md` says how
   far each has been tried. A project's own way lives in its own
   `method.md`, not here.
+- An example has a picture of it on one page in `assets/`. A change
+  that makes a picture wrong updates its HTML and its PNG in the same
+  change.
 - What we mean to do next is a plan in `next/`. A plan is deleted
   when it is done.
-- `decisions.md` says why the method is as it is today. It is not a
-  history: an entry about something that is gone goes too.
+- `decisions.md` says why the method is as it is today. It does not
+  repeat what the method and the examples say. It is not a history: an
+  entry about something that is gone goes too.
